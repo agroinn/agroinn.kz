@@ -1,0 +1,34 @@
+/* Partner solutions: isolated styles, no change to core product sections. */
+.partners-teaser{padding-block:clamp(32px,5vw,64px);border-top:1px solid var(--line);background:var(--paper)}
+.partners-teaser h2{font-size:clamp(1.6rem,2.8vw,2.5rem);letter-spacing:-.035em;line-height:1.16}
+.partners-teaser .eyebrow{margin-bottom:10px}
+.partners-teaser-inner{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:24px}
+.partners-teaser p:not(.eyebrow){color:var(--muted);margin-top:10px;max-width:620px}
+.partners-categories{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}
+.partners-categories a{font-size:.85rem;color:var(--moss);border:1px solid var(--line);border-radius:20px;padding:7px 12px}
+.partners-categories a:hover{background:#e9eed9}
+.partner-link{border:1px solid #aab9a2;color:var(--moss);background:transparent}
+.partner-link:hover{background:#e9eed9}
+.partners-page .partners-intro{padding-block:clamp(40px,6vw,80px) 32px}
+.partners-page h1{font-size:clamp(2rem,4.2vw,4rem);letter-spacing:-.045em;line-height:1.08;max-width:900px}
+.partners-page .partners-intro p:not(.eyebrow){margin-top:16px;color:var(--muted);max-width:800px}
+.partner-supplier{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:24px}
+.partner-supplier img{width:250px;height:49px;object-fit:contain;border-radius:4px}
+.partner-supplier span{color:var(--muted);font-size:.88rem}
+.partner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding-bottom:32px}
+.partner-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:13px;scroll-margin-top:18px;min-width:0}
+.partner-card-head{display:flex;align-items:center;gap:16px}
+.partner-visual{width:96px;height:96px;flex:none;border-radius:9px;background:white url("data:image/webp;base64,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") no-repeat;background-size:480px 96px}
+.partner-card .eyebrow{font-size:.68rem;margin-bottom:6px}
+.partner-card h2{font-size:clamp(1.2rem,2vw,1.65rem);letter-spacing:-.025em;overflow-wrap:anywhere}
+.partner-card p{color:var(--muted);font-size:.95rem}
+.partner-card details{border-top:1px solid var(--line);padding-top:12px}
+.partner-card summary{cursor:pointer;font-weight:700;color:var(--moss)}
+.partner-card details p{margin-top:10px}
+.partner-card .partner-link{margin-top:auto;min-height:42px;font-size:.85rem;white-space:normal}
+.partner-disclosure{padding:0 0 45px;color:var(--muted);font-size:.88rem;max-width:850px}
+.partner-topbar{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:76px;flex-wrap:wrap;padding-block:12px}
+.partner-topbar .button{min-height:42px}
+@media(max-width:680px){.partners-teaser-inner,.partner-grid{grid-template-columns:1fr}.partner-card{padding:16px}.partner-card-head{gap:12px}.partner-visual{width:80px;height:80px;background-size:400px 80px}.partner-card .partner-visual{background-position:calc(var(--sprite-index) * -80px) 0!important}.partner-topbar{gap:12px}.partner-topbar .button{font-size:.8rem;padding:9px 12px}}
+/* Existing navigation has an additional item; preserve its mobile breakpoint. */
+@media(min-width:1081px) and (max-width:1350px){.header-inner{gap:16px}.main-nav{gap:15px;font-size:.84rem}}
