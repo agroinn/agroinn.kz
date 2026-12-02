@@ -118,14 +118,18 @@
         </div>
         <div class="product-window">
           <div class="product-tabs" style="flex-wrap: wrap" role="tablist" aria-label="Данные мониторинга" hidden>
-            <button type="button" id="tab-crops" role="tab" aria-selected="true" aria-controls="panel-crops">Посевы</button>
+            <button type="button" id="tab-parent-material" role="tab" aria-selected="true" aria-controls="panel-parent-material">Материнские породы</button>
+            <button type="button" id="tab-crops" role="tab" aria-selected="false" tabindex="-1" aria-controls="panel-crops">Посевы</button>
             <button type="button" id="tab-soil" role="tab" aria-selected="false" aria-controls="panel-soil" tabindex="-1">Почва</button>
             <button type="button" id="tab-weather" role="tab" aria-selected="false" aria-controls="panel-weather" tabindex="-1">Погода</button>
             <button type="button" id="tab-productivity" role="tab" aria-selected="false" aria-controls="panel-productivity" tabindex="-1">Индекс производительности почв</button>
             <button type="button" id="tab-landforms" role="tab" aria-selected="false" aria-controls="panel-landforms" tabindex="-1">Геометрические формы рельефа</button>
             <button type="button" id="tab-salinity" role="tab" aria-selected="false" aria-controls="panel-salinity" tabindex="-1">Засоленность почв</button>
-            <button type="button" id="tab-parent-material" role="tab" aria-selected="false" aria-controls="panel-parent-material" tabindex="-1">Материнские породы</button>
             <button type="button" id="tab-soil-types" role="tab" aria-selected="false" aria-controls="panel-soil-types" tabindex="-1">Типы почв</button>
+          </div>
+          <div class="product-panel" id="panel-parent-material" role="tabpanel" aria-labelledby="tab-parent-material">
+            <img src="./assets/parent-material.webp" alt="Материнские породы" loading="lazy">
+            <div class="product-caption"><h3>Материнские породы</h3></div>
           </div>
           <div class="product-panel" id="panel-crops" role="tabpanel" aria-labelledby="tab-crops">
             <img src="./assets/agent-crops.webp" width="475" height="262" alt="Карта трёх участков AgroInn с цветовыми зонами и значениями NDVI" loading="lazy">
@@ -150,10 +154,6 @@
           <div class="product-panel" id="panel-salinity" role="tabpanel" aria-labelledby="tab-salinity">
             <img src="./assets/salinity.webp" alt="Засоленность почв" loading="lazy">
             <div class="product-caption"><h3>Засоленность почв</h3></div>
-          </div>
-          <div class="product-panel" id="panel-parent-material" role="tabpanel" aria-labelledby="tab-parent-material">
-            <img src="./assets/parent-material.webp" alt="Материнские породы" loading="lazy">
-            <div class="product-caption"><h3>Материнские породы</h3></div>
           </div>
           <div class="product-panel" id="panel-soil-types" role="tabpanel" aria-labelledby="tab-soil-types">
             <img src="./assets/soil-types.webp" alt="Типы почв" loading="lazy">
