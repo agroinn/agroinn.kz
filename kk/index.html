@@ -118,14 +118,18 @@
         </div>
         <div class="product-window">
           <div class="product-tabs" style="flex-wrap: wrap" role="tablist" aria-label="Мониторинг деректері" hidden>
-            <button type="button" id="tab-crops" role="tab" aria-selected="true" aria-controls="panel-crops">Егіс</button>
+            <button type="button" id="tab-parent-material" role="tab" aria-selected="true" aria-controls="panel-parent-material">Топырақ түзуші жыныстар</button>
+            <button type="button" id="tab-crops" role="tab" aria-selected="false" tabindex="-1" aria-controls="panel-crops">Егіс</button>
             <button type="button" id="tab-soil" role="tab" aria-selected="false" aria-controls="panel-soil" tabindex="-1">Топырақ</button>
             <button type="button" id="tab-weather" role="tab" aria-selected="false" aria-controls="panel-weather" tabindex="-1">Ауа райы</button>
             <button type="button" id="tab-productivity" role="tab" aria-selected="false" aria-controls="panel-productivity" tabindex="-1">Топырақ өнімділігінің индексі</button>
             <button type="button" id="tab-landforms" role="tab" aria-selected="false" aria-controls="panel-landforms" tabindex="-1">Жер бедерінің геометриялық пішіндері</button>
             <button type="button" id="tab-salinity" role="tab" aria-selected="false" aria-controls="panel-salinity" tabindex="-1">Топырақтың тұздануы</button>
-            <button type="button" id="tab-parent-material" role="tab" aria-selected="false" aria-controls="panel-parent-material" tabindex="-1">Топырақ түзуші жыныстар</button>
             <button type="button" id="tab-soil-types" role="tab" aria-selected="false" aria-controls="panel-soil-types" tabindex="-1">Топырақ типтері</button>
+          </div>
+          <div class="product-panel" id="panel-parent-material" role="tabpanel" aria-labelledby="tab-parent-material">
+            <img src="../assets/parent-material.webp" alt="Топырақ түзуші жыныстар" loading="lazy">
+            <div class="product-caption"><h3>Топырақ түзуші жыныстар</h3></div>
           </div>
           <div class="product-panel" id="panel-crops" role="tabpanel" aria-labelledby="tab-crops">
             <img src="../assets/agent-crops.webp" width="475" height="262" alt="AgroInn-дегі үш учаскенің түрлі түсті аймақтары мен NDVI мәндері көрсетілген карта" loading="lazy">
@@ -150,10 +154,6 @@
           <div class="product-panel" id="panel-salinity" role="tabpanel" aria-labelledby="tab-salinity">
             <img src="../assets/salinity.webp" alt="Топырақтың тұздануы" loading="lazy">
             <div class="product-caption"><h3>Топырақтың тұздануы</h3></div>
-          </div>
-          <div class="product-panel" id="panel-parent-material" role="tabpanel" aria-labelledby="tab-parent-material">
-            <img src="../assets/parent-material.webp" alt="Топырақ түзуші жыныстар" loading="lazy">
-            <div class="product-caption"><h3>Топырақ түзуші жыныстар</h3></div>
           </div>
           <div class="product-panel" id="panel-soil-types" role="tabpanel" aria-labelledby="tab-soil-types">
             <img src="../assets/soil-types.webp" alt="Топырақ типтері" loading="lazy">
