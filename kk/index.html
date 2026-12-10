@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f8f0">
-  <title>AgroInn Қазақстан — цифрлық агрономиялық платформа</title>
-  <meta name="description" content="AgroInn топырақты терең диагностикалауды, егістікті жыл бойы бақылауды және AgroInn-Agent арқылы агрономға қолдау көрсетуді біріктіреді.">
+  <title>AgroInn Қазақстан — ғылыми-технологиялық сервис — топырақ деректері негізінде өнім экономикасын басқару</title>
+  <meta name="description" content="Ғылыми-технологиялық сервис. Егістік өнімділігін шектейтін факторларды анықтап, өнімнің өзіндік құнын төмендету үшін ресурстарды қайда бағыттау керегін көрсетеміз.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="kk_KZ">
   <meta property="og:locale:alternate" content="ru_KZ">
-  <meta property="og:title" content="AgroInn Қазақстан — цифрлық агрономиялық платформа">
-  <meta property="og:description" content="Егістігіңіздің өнімділігін қандай факторлар шектейтінін және осы маусымда қандай шаралар қабылдауға болатынын біліңіз.">
+  <meta property="og:title" content="AgroInn Қазақстан — ғылыми-технологиялық сервис — топырақ деректері негізінде өнім экономикасын басқару">
+  <meta property="og:description" content="Егістік өнімділігін шектейтін факторларды анықтап, өнімнің өзіндік құнын төмендету үшін ресурстарды қайда бағыттау керегін көрсетеміз.">
   <meta property="og:image" content="https://agroinn.kz/assets/field-sunrise.webp">
   <link rel="canonical" href="https://agroinn.kz/kk/">
   <link rel="alternate" hreflang="ru-KZ" href="https://agroinn.kz/">
@@ -20,6 +20,30 @@
   <link rel="stylesheet" href="../assets/styles.css">
   <link rel="stylesheet" href="../assets/partners.css">
   <script src="../assets/site.js" defer></script>
+<style>
+/* AgroInn: crop economics positioning */
+.hero h1 {font-size:clamp(2.55rem,5.1vw,4.85rem);line-height:1.05;letter-spacing:-.045em;text-wrap:balance}
+.hero .hero-copy {width:min(880px,100%)}
+.economy-section {background:#eef1e7}
+.economy-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.economy-card {background:#fffef8;border:1px solid var(--line,#d6dfcc);border-radius:14px;padding:clamp(18px,2.5vw,30px)}
+.economy-card .econ-number {display:block;color:#527249;font-size:.82rem;font-weight:700;margin-bottom:15px}
+.economy-card h3 {font-size:clamp(1.15rem,2vw,1.55rem);margin:0 0 10px}
+.economy-card p,.results-list li,.extra-service p {line-height:1.55}
+.economy-goal {margin-top:16px;padding:22px 20px;border-radius:14px;background:#314837;color:#fffef8;text-align:center}
+.economy-goal strong {display:block;color:var(--lime,#e5f5a8);font-size:clamp(1.15rem,2.5vw,1.65rem);margin-bottom:6px}
+.economy-goal p {margin:0;font-size:.92rem}
+.results-grid {display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(20px,4vw,48px);align-items:start}
+.results-list {list-style:none;padding:0;margin:18px 0 0}
+.results-list li {display:flex;gap:12px;border-bottom:1px solid var(--line,#d6dfcc);padding:13px 0}
+.results-list li::before {content:"✓";color:#527249;font-weight:700;flex:none}
+.extra-service {background:#f1f3e9;border:1px solid var(--line,#d6dfcc);border-radius:16px;padding:clamp(20px,3.2vw,36px)}
+.extra-service h3 {font-size:clamp(1.3rem,2.1vw,1.8rem);line-height:1.15;margin:10px 0 15px}
+.extra-service p {margin:0 0 14px}
+.extra-service .button {margin-top:5px;max-width:100%;white-space:normal}
+@media(max-width:780px){.economy-grid,.results-grid{grid-template-columns:1fr}.economy-grid{gap:12px}.hero h1{font-size:clamp(2.05rem,6.6vw,3.65rem)}}
+@media(max-width:480px){html[lang] .hero h1{font-size:clamp(1.8rem,7vw,2.6rem);letter-spacing:-.035em}.hero h1 span{display:inline}}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#main">Мазмұнға өту</a>
@@ -34,7 +58,7 @@
       </button>
       <nav class="main-nav" id="main-nav" aria-label="Сайт бөлімдері">
         <a href="#method">Қалай жұмыс істейді</a>
-        <a href="#agent">AgroInn-Agent</a>
+        <a href="#agent">Технология</a>
         <a href="#video">Бейне</a>
         <a href="#about">Компания туралы</a>
         <a href="#partners">Серіктестер</a>
@@ -55,9 +79,9 @@
       </picture>
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow eyebrow-light">Цифрлық агрономиялық платформа</p>
-          <h1 id="hero-title">Егін өнімінің өзіндік құнын<br class="hero-break"> <span>төмендету үшін</span></h1>
-          <p class="hero-description">Өнім мен қаражаттың қай жерде, не себепті жоғалатынын анықтауға және осы маусымда қандай шаралар қабылдауға болатынын түсінуге көмектесеміз.</p>
+          <p class="eyebrow eyebrow-light">Ғылыми-технологиялық сервис</p>
+          <h1 id="hero-title">Топырақ деректері негізінде <span>өнім экономикасын басқару</span></h1>
+          <p class="hero-description">Егістік өнімділігін шектейтін факторларды анықтап, өнімнің өзіндік құнын төмендету үшін ресурстарды қайда бағыттау керегін көрсетеміз.</p>
           <div class="hero-actions">
             <a class="button button-lime" href="#contacts">Егістігіңізді талқылайық <span class="arrow" aria-hidden="true"></span></a>
             <a class="button button-glass" href="/meet/">Кездесуді жоспарлаңыз <span class="arrow" aria-hidden="true"></span></a>
@@ -81,8 +105,8 @@
       <div class="wrap">
         <p class="eyebrow">AgroInn қалай жұмыс істейді</p>
         <div class="section-intro">
-          <h2 id="method-title">Топырақ кескінінен<br class="wide-break"> нақты шешімдерге дейін</h2>
-          <p>Терең қабаттардың тығыздалуы, тұздануы немесе ылғал сыйымдылығының төмендігі тамырдың өсуін тежеп, өнімділікті төмендетуі мүмкін.</p>
+          <h2 id="method-title">Топырақтан <span>өнім экономикасына дейін</span></h2>
+          <p>Топырақ қасиеттері мен егістік жағдайларынан өнімділік пен шығындар тұрғысынан негізделген шешімдерге дейін.</p>
         </div>
         <div class="method-grid">
           <figure class="soil-figure">
@@ -92,31 +116,68 @@
           <ol class="method-steps" role="list">
             <li>
               <span class="step-number" aria-hidden="true">1</span>
-              <div><h3>Топырақтың 3D кескінін жасаймыз</h3><p>0–200 см тереңдіктегі қабаттарды зерттеп, тамырдың дамуын және өсімдікке қолжетімді ылғал мен қоректік заттарды шектейтін ықтимал факторларды анықтаймыз.</p></div>
+              <div><h3>Топырақты зерттейміз</h3><p>Агроэкологиялық бағалау жүргіземіз: топырақты 200 см тереңдікке дейін, климаттық жағдайлар мен жер бедерін талдаймыз.</p></div>
             </li>
             <li>
               <span class="step-number" aria-hidden="true">2</span>
-              <div><h3>Егістік деректерін салыстырамыз</h3><p>Топырақ қасиеттерін жауын-шашын мен жел туралы көпжылдық деректермен, жер бедерімен және егістіктің экожүйесімен бірге талдаймыз.</p></div>
+              <div><h3>Шектеуші факторларды анықтаймыз</h3><p>Өнімділік пен ресурстарды пайдалану тиімділігін шектейтін факторларды анықтаймыз.</p></div>
             </li>
             <li>
               <span class="step-number" aria-hidden="true">3</span>
-              <div><h3>Іс-қимыл жоспарын әзірлейміз</h3><p>Агрономдар мен топырақтанушылар қорытындыларды тексереді. Шаруашылық есеп, технологиялық карта және жұмыс жоспарын алады. Бұл деректерді AgroInn-Agent қолданады.</p></div>
+              <div><h3>Шешімдер әзірлейміз</h3><p>Технологиялық карталар мен іс-шаралар хаттамаларын әзірлеп, басымдықтарды анықтаймыз.</p></div>
             </li>
             <li>
               <span class="step-number" aria-hidden="true">4</span>
-              <div><h3>Егістікті жыл бойы бақылаймыз</h3><p>Ауытқуларды дер кезінде байқау үшін топырақтың жай-күйін, ауа райын және дақылдардың дамуын бақылаймыз.</p></div>
+              <div><h3>Экономикалық негіздеме жасаймыз</h3><p>Шығындарды, өнімділіктің ықтимал өсімін және іс-шаралардың экономикалық тиімділігін салыстырамыз.</p></div>
             </li>
           </ol>
         </div>
       </div>
     </section>
 
+    <section class="economy-section section" id="directions" aria-labelledby="directions-title">
+      <div class="wrap">
+        <p class="eyebrow">Өнім экономикасын басқару</p>
+        <h2 id="directions-title">Үш бағыт — бір мақсат</h2>
+        <div class="economy-grid">
+          <article class="economy-card"><span class="econ-number" aria-hidden="true">01</span><h3>Агрономиялық</h3><p>Топырақ деректері негізінде өнімділікті және агротехнологиялардың тиімділігін арттыру.</p></article>
+          <article class="economy-card"><span class="econ-number" aria-hidden="true">02</span><h3>Коммерциялық</h3><p>Сатып алу бағаларын төмендету үшін шаруашылықтардың қажеттіліктерін біріктіру тетігін дамытып жатырмыз.</p></article>
+          <article class="economy-card"><span class="econ-number" aria-hidden="true">03</span><h3>Қаржылық</h3><p>Шешімдерді экономикалық негіздеу және қаражат салудың басым бағыттарын анықтау.</p></article>
+        </div>
+        <div class="economy-goal"><strong>Өнім бірлігінің өзіндік құнын төмендету</strong><p>Негізі: топырақтану, деректер және алгоритмдер</p></div>
+      </div>
+    </section>
+
+    <section class="results-section section" id="results" aria-labelledby="results-title">
+      <div class="wrap results-grid">
+        <div>
+          <p class="eyebrow">Жұмыс нәтижелері</p>
+          <h2 id="results-title">Шаруашылық не алады</h2>
+          <ul class="results-list">
+              <li>Егістіктерді агроэкологиялық бағалау</li>
+              <li>Өнімділікті шектейтін факторларды анықтау</li>
+              <li>Технологиялық карталар мен іс-шаралар хаттамалары</li>
+              <li>Қаражат салудың басым бағыттарын анықтау</li>
+              <li>Ұсынылған іс-шаралардың экономикалық негіздемесі</li>
+          </ul>
+          <p style="margin-top:14px;color:var(--muted,#536452);font-size:.92rem">Нәтижелердің құрамы таңдалған қызметке және шаруашылық міндеттеріне байланысты.</p>
+        </div>
+        <aside class="extra-service" id="teo" aria-labelledby="teo-title">
+          <p class="eyebrow">Бөлек ақылы қызмет</p>
+          <h3 id="teo-title">Қаржыландыру алу үшін ТЭН әзірлеу</h3>
+          <p>Қажет болған жағдайда несие, грант және субсидия алу үшін техникалық-экономикалық негіздеме әзірлеуге көмектесеміз.</p>
+          <p><strong>Дайындау мерзімі — қажетті құжаттар алынғаннан кейін 72 сағаттан бастап.</strong></p>
+          <a class="button button-lime" href="mailto:info@agroinn.ai?subject=%D2%9A%D0%B0%D1%80%D0%B6%D1%8B%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B%D1%80%D1%83%20%D0%B0%D0%BB%D1%83%20%D2%AF%D1%88%D1%96%D0%BD%20%D0%A2%D0%AD%D0%9D%20%D1%81%D2%B1%D1%80%D0%B0%D1%82%D1%83">ТЭН сұрату <span class="arrow" aria-hidden="true"></span></a>
+        </aside>
+      </div>
+    </section>
+
     <section class="agent section" id="agent" aria-labelledby="agent-title">
       <div class="wrap agent-grid">
         <div class="agent-copy">
-          <p class="eyebrow eyebrow-light">Егістік мониторингі</p>
-          <h2 id="agent-title"><span>AgroInn-Agent</span> шаруашылық агрономымен бірге жұмыс істейді</h2>
-          <p>Агент әр егістік бойынша деректерді талдайды, тәуекелдерді анықтайды және нені тексеру, жұмысты қай уақытқа жоспарлау керегін шешуге көмектеседі.</p>
+          <p class="eyebrow eyebrow-light">Деректер, ғылым және алгоритмдер</p>
+          <h2 id="agent-title"><span>AgroInn</span> ғылыми-технологиялық негізі</h2>
+          <p>Ғылыми әдістер, өз алгоритмдеріміз, топырақ пен климат деректері негізделген шешімдер әзірлеуге мүмкіндік береді. Жасанды интеллект (AgroInn-Agent) есептеу нәтижелерін түсіндіруге көмектеседі.</p>
           <a class="text-link" href="#video">Көрсетілімді көру <span class="arrow arrow-down-right" aria-hidden="true"></span></a>
         </div>
         <div class="product-window">
@@ -178,18 +239,18 @@
               <span class="video-duration">1 мин</span>
             </div>
             <div class="video-copy">
-              <div><h3>AgroInn туралы бір минутта</h3><p>Платформамен және оның егістікті басқару тәсілімен қысқаша танысыңыз.</p></div>
+              <div><h3>AgroInn туралы бір минутта</h3><p>AgroInn және өнім экономикасын басқару тәсілімізбен қысқаша танысыңыз.</p></div>
               <span class="video-arrow" aria-hidden="true"><span class="arrow"></span></span>
             </div>
           </a>
-          <a class="video-card" href="https://youtu.be/qmFIRGveGB4?si=rMNUyUHoZaWb1UUK" target="_blank" rel="noopener noreferrer" aria-label="Платформаның 18 минуттық көрсетілімі — YouTube сайтында көру">
+          <a class="video-card" href="https://youtu.be/qmFIRGveGB4?si=rMNUyUHoZaWb1UUK" target="_blank" rel="noopener noreferrer" aria-label="AgroInn технологиясының 18 минуттық көрсетілімі — YouTube сайтында көру">
             <div class="video-cover video-cover-system">
               <img src="../assets/video-demonstration.webp" width="918" height="274" alt="" loading="lazy">
               <span class="video-play" aria-hidden="true"><span class="play-triangle"></span></span>
               <span class="video-duration">18 мин</span>
             </div>
             <div class="video-copy">
-              <div><h3>Платформаның көрсетілімі</h3><p>Бағдарлама интерфейсі мен жүйенің мүмкіндіктеріне шолу.</p></div>
+              <div><h3>AgroInn технологиясының көрсетілімі</h3><p>AgroInn егістікті қалай талдайды және ұсыныстар әзірлейді.</p></div>
               <span class="video-arrow" aria-hidden="true"><span class="arrow"></span></span>
             </div>
           </a>
