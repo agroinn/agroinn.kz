@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f8f0">
-  <title>AgroInn Казахстан — цифровая агрономическая платформа</title>
-  <meta name="description" content="AgroInn объединяет глубокую диагностику почвы, круглогодичный мониторинг полей и поддержку агронома хозяйства с AgroInn-Agent.">
+  <title>AgroInn Казахстан — научно-технологический сервис — управление экономикой урожая на основе данных о почве</title>
+  <meta name="description" content="Научно-технологический сервис. Выявляем ограничения продуктивности полей и определяем, куда направить ресурсы, чтобы снизить себестоимость урожая.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ru_KZ">
   <meta property="og:locale:alternate" content="kk_KZ">
-  <meta property="og:title" content="AgroInn Казахстан — цифровая агрономическая платформа">
-  <meta property="og:description" content="Узнайте, что ограничивает урожайность ваших полей и какие меры можно принять уже в этом сезоне.">
+  <meta property="og:title" content="AgroInn Казахстан — научно-технологический сервис — управление экономикой урожая на основе данных о почве">
+  <meta property="og:description" content="Выявляем ограничения продуктивности полей и определяем, куда направить ресурсы, чтобы снизить себестоимость урожая.">
   <meta property="og:image" content="https://agroinn.kz/assets/field-sunrise.webp">
   <link rel="canonical" href="https://agroinn.kz/">
   <link rel="alternate" hreflang="ru-KZ" href="https://agroinn.kz/">
@@ -20,6 +20,30 @@
   <link rel="stylesheet" href="./assets/styles.css">
   <link rel="stylesheet" href="./assets/partners.css">
   <script src="./assets/site.js" defer></script>
+<style>
+/* AgroInn: crop economics positioning */
+.hero h1 {font-size:clamp(2.55rem,5.1vw,4.85rem);line-height:1.05;letter-spacing:-.045em;text-wrap:balance}
+.hero .hero-copy {width:min(880px,100%)}
+.economy-section {background:#eef1e7}
+.economy-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.economy-card {background:#fffef8;border:1px solid var(--line,#d6dfcc);border-radius:14px;padding:clamp(18px,2.5vw,30px)}
+.economy-card .econ-number {display:block;color:#527249;font-size:.82rem;font-weight:700;margin-bottom:15px}
+.economy-card h3 {font-size:clamp(1.15rem,2vw,1.55rem);margin:0 0 10px}
+.economy-card p,.results-list li,.extra-service p {line-height:1.55}
+.economy-goal {margin-top:16px;padding:22px 20px;border-radius:14px;background:#314837;color:#fffef8;text-align:center}
+.economy-goal strong {display:block;color:var(--lime,#e5f5a8);font-size:clamp(1.15rem,2.5vw,1.65rem);margin-bottom:6px}
+.economy-goal p {margin:0;font-size:.92rem}
+.results-grid {display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(20px,4vw,48px);align-items:start}
+.results-list {list-style:none;padding:0;margin:18px 0 0}
+.results-list li {display:flex;gap:12px;border-bottom:1px solid var(--line,#d6dfcc);padding:13px 0}
+.results-list li::before {content:"✓";color:#527249;font-weight:700;flex:none}
+.extra-service {background:#f1f3e9;border:1px solid var(--line,#d6dfcc);border-radius:16px;padding:clamp(20px,3.2vw,36px)}
+.extra-service h3 {font-size:clamp(1.3rem,2.1vw,1.8rem);line-height:1.15;margin:10px 0 15px}
+.extra-service p {margin:0 0 14px}
+.extra-service .button {margin-top:5px;max-width:100%;white-space:normal}
+@media(max-width:780px){.economy-grid,.results-grid{grid-template-columns:1fr}.economy-grid{gap:12px}.hero h1{font-size:clamp(2.05rem,6.6vw,3.65rem)}}
+@media(max-width:480px){html[lang] .hero h1{font-size:clamp(1.8rem,7vw,2.6rem);letter-spacing:-.035em}.hero h1 span{display:inline}}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#main">Перейти к содержанию</a>
@@ -34,7 +58,7 @@
       </button>
       <nav class="main-nav" id="main-nav" aria-label="Разделы сайта">
         <a href="#method">Как работает</a>
-        <a href="#agent">AgroInn-Agent</a>
+        <a href="#agent">Технология</a>
         <a href="#video">Видео</a>
         <a href="#about">О компании</a>
         <a href="#partners">Партнёры</a>
@@ -55,9 +79,9 @@
       </picture>
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow eyebrow-light">Цифровая агрономическая платформа</p>
-          <h1 id="hero-title">Для снижения<br class="hero-break"> <span>себестоимости урожая</span></h1>
-          <p class="hero-description">Помогаем понять, где и почему хозяйство теряет урожай и деньги, и что с этим делать уже в этом сезоне.</p>
+          <p class="eyebrow eyebrow-light">Научно-технологический сервис</p>
+          <h1 id="hero-title">Управление экономикой урожая <span>на основе данных о почве</span></h1>
+          <p class="hero-description">Выявляем ограничения продуктивности полей и определяем, куда направить ресурсы, чтобы снизить себестоимость урожая.</p>
           <div class="hero-actions">
             <a class="button button-lime" href="#contacts">Обсудить ваши поля <span class="arrow" aria-hidden="true"></span></a>
             <a class="button button-glass" href="/meet2/">Назначьте встречу <span class="arrow" aria-hidden="true"></span></a>
@@ -81,8 +105,8 @@
       <div class="wrap">
         <p class="eyebrow">Как работает AgroInn</p>
         <div class="section-intro">
-          <h2 id="method-title">От почвенного профиля<br class="wide-break"> к решениям в поле</h2>
-          <p>Уплотнение, засоление или низкая влагоёмкость на глубине могут ограничивать рост корней и снижать урожайность.</p>
+          <h2 id="method-title">От почвы <span>к экономике урожая</span></h2>
+          <p>От свойств почвы и условий поля — к решениям, обоснованным с точки зрения урожайности и затрат.</p>
         </div>
         <div class="method-grid">
           <figure class="soil-figure">
@@ -92,31 +116,68 @@
           <ol class="method-steps" role="list">
             <li>
               <span class="step-number" aria-hidden="true">1</span>
-              <div><h3>Строим 3D-профиль почвы</h3><p>Изучаем слои на глубине 0–200 см, чтобы выявить возможные ограничения для корней, доступной влаги и питания растений.</p></div>
+              <div><h3>Изучаем почву</h3><p>Проводим агроэкологическую оценку: анализируем почву на глубине до 200 см, климатические условия и рельеф.</p></div>
             </li>
             <li>
               <span class="step-number" aria-hidden="true">2</span>
-              <div><h3>Сопоставляем данные поля</h3><p>Связываем свойства почвы с многолетними данными об осадках и ветре, с рельефом и экосистемой поля.</p></div>
+              <div><h3>Выявляем ограничения</h3><p>Определяем факторы, ограничивающие урожайность и эффективность использования ресурсов.</p></div>
             </li>
             <li>
               <span class="step-number" aria-hidden="true">3</span>
-              <div><h3>Готовим план действий</h3><p>Агрономы и почвоведы проверяют выводы. Хозяйство получает технологическую карту с рекомендациями по обработке почвы, выбору семян, видам и нормам внесения удобрений.</p></div>
+              <div><h3>Разрабатываем решения</h3><p>Формируем технологические карты и протоколы мероприятий, определяем приоритеты.</p></div>
             </li>
             <li>
               <span class="step-number" aria-hidden="true">4</span>
-              <div><h3>Помогаем оптимизировать затраты</h3><p>Рассчитываем экономическую целесообразность рекомендованных мероприятий. Показываем, куда стоит вкладывать деньги, а где можно сократить расходы.</p></div>
+              <div><h3>Обосновываем экономику</h3><p>Сопоставляем затраты, потенциальную прибавку урожайности и экономическую эффективность мероприятий.</p></div>
             </li>
           </ol>
         </div>
       </div>
     </section>
 
+    <section class="economy-section section" id="directions" aria-labelledby="directions-title">
+      <div class="wrap">
+        <p class="eyebrow">Управление экономикой урожая</p>
+        <h2 id="directions-title">Три направления — одна цель</h2>
+        <div class="economy-grid">
+          <article class="economy-card"><span class="econ-number" aria-hidden="true">01</span><h3>Агрономическое</h3><p>Повышение урожайности и эффективности агротехнологий на основе данных о почве.</p></article>
+          <article class="economy-card"><span class="econ-number" aria-hidden="true">02</span><h3>Коммерческое</h3><p>Развиваем механизм объединения потребностей хозяйств для снижения закупочных цен.</p></article>
+          <article class="economy-card"><span class="econ-number" aria-hidden="true">03</span><h3>Финансовое</h3><p>Экономическое обоснование решений и определение приоритетов вложения средств.</p></article>
+        </div>
+        <div class="economy-goal"><strong>Снижение себестоимости единицы урожая</strong><p>Фундамент: почвоведение, данные и алгоритмы</p></div>
+      </div>
+    </section>
+
+    <section class="results-section section" id="results" aria-labelledby="results-title">
+      <div class="wrap results-grid">
+        <div>
+          <p class="eyebrow">Результаты работы</p>
+          <h2 id="results-title">Что получает хозяйство</h2>
+          <ul class="results-list">
+              <li>Агроэкологическая оценка полей</li>
+              <li>Выявление факторов, ограничивающих урожайность</li>
+              <li>Технологические карты и протоколы мероприятий</li>
+              <li>Определение приоритетных направлений вложения средств</li>
+              <li>Экономическое обоснование рекомендуемых мероприятий</li>
+          </ul>
+          <p style="margin-top:14px;color:var(--muted,#536452);font-size:.92rem">Состав результатов зависит от выбранной услуги и задач хозяйства.</p>
+        </div>
+        <aside class="extra-service" id="teo" aria-labelledby="teo-title">
+          <p class="eyebrow">Отдельная платная услуга</p>
+          <h3 id="teo-title">Подготовка ТЭО для получения финансирования</h3>
+          <p>При необходимости помогаем подготовить технико-экономическое обоснование для получения кредитов, грантов и субсидий.</p>
+          <p><strong>Срок подготовки — от 72 часов после получения необходимых документов.</strong></p>
+          <a class="button button-lime" href="mailto:info@agroinn.ai?subject=%D0%97%D0%B0%D0%BF%D1%80%D0%BE%D1%81%20%D0%A2%D0%AD%D0%9E%20%D0%B4%D0%BB%D1%8F%20%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D1%8F%20%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F">Запросить ТЭО <span class="arrow" aria-hidden="true"></span></a>
+        </aside>
+      </div>
+    </section>
+
     <section class="agent section" id="agent" aria-labelledby="agent-title">
       <div class="wrap agent-grid">
         <div class="agent-copy">
-          <p class="eyebrow eyebrow-light">Рекомендации по полю</p>
-          <h2 id="agent-title"><span>AgroInn</span> помогает понять, что вносить, в каком объёме и где можно сэкономить</h2>
-          <p>Мы анализируем данные по каждому полю и даём понятные рекомендации: какие удобрения вносить, в каком объёме, какие работы запланировать и где можно оптимизировать затраты без потери урожая.</p>
+          <p class="eyebrow eyebrow-light">Данные, наука и алгоритмы</p>
+          <h2 id="agent-title">Научно-технологическая основа <span>AgroInn</span></h2>
+          <p>Научные методики, собственные алгоритмы, почвенные и климатические данные позволяют формировать обоснованные решения. Искусственный интеллект (AgroInn-Agent) помогает интерпретировать результаты расчётов.</p>
           <a class="text-link" href="#video">Посмотреть демонстрацию <span class="arrow arrow-down-right" aria-hidden="true"></span></a>
         </div>
         <div class="product-window">
@@ -178,18 +239,18 @@
               <span class="video-duration">1 мин</span>
             </div>
             <div class="video-copy">
-              <div><h3>AgroInn за одну минуту</h3><p>Короткое знакомство с платформой и её подходом к управлению полем.</p></div>
+              <div><h3>AgroInn за одну минуту</h3><p>Короткое знакомство с AgroInn и нашим подходом к экономике урожая.</p></div>
               <span class="video-arrow" aria-hidden="true"><span class="arrow"></span></span>
             </div>
           </a>
-          <a class="video-card" href="https://youtu.be/qmFIRGveGB4?si=rMNUyUHoZaWb1UUK" target="_blank" rel="noopener noreferrer" aria-label="18-минутная демонстрация платформы — смотреть на YouTube">
+          <a class="video-card" href="https://youtu.be/qmFIRGveGB4?si=rMNUyUHoZaWb1UUK" target="_blank" rel="noopener noreferrer" aria-label="18-минутная демонстрация технологии AgroInn — смотреть на YouTube">
             <div class="video-cover video-cover-system">
               <img src="./assets/video-demonstration.webp" width="918" height="274" alt="" loading="lazy">
               <span class="video-play" aria-hidden="true"><span class="play-triangle"></span></span>
               <span class="video-duration">18 мин</span>
             </div>
             <div class="video-copy">
-              <div><h3>Демонстрация платформы</h3><p>Обзор интерфейса программы и возможностей системы.</p></div>
+              <div><h3>Демонстрация технологии AgroInn</h3><p>Как AgroInn анализирует поля и формирует рекомендации.</p></div>
               <span class="video-arrow" aria-hidden="true"><span class="arrow"></span></span>
             </div>
           </a>
