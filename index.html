@@ -45,7 +45,8 @@
 @media(max-width:780px){.economy-grid,.results-grid{grid-template-columns:1fr}.economy-grid{gap:12px}.hero h1{font-size:clamp(2.05rem,6.6vw,3.65rem)}}
 @media(max-width:480px){html[lang] .hero h1{font-size:clamp(1.8rem,7vw,2.6rem);letter-spacing:-.035em}.hero h1 span{display:inline}}
 .videos .video-grid {grid-template-columns:minmax(0,760px);justify-content:center}
-.videos .video-cover {aspect-ratio:16/9}
+.videos .video-embed {position:relative;width:100%;aspect-ratio:16/9;background:#15271d}
+.videos .video-embed iframe {position:absolute;inset:0;display:block;width:100%;height:100%;border:0}
 </style>
   <script src="https://agroinn.ai/agroinn-site/assets/assistant.js?v=1" defer></script>
 </head>
@@ -89,7 +90,7 @@
           <div class="hero-actions">
             <a class="button button-lime" href="#contacts">Обсудить ваши поля <span class="arrow" aria-hidden="true"></span></a>
             <a class="button button-glass" href="/meet2/">Назначьте встречу <span class="arrow" aria-hidden="true"></span></a>
-            <a class="button button-glass" href="https://youtu.be/PULCRV3fFEU" target="_blank" rel="noopener noreferrer">
+            <a class="button button-glass" href="#video">
               <span class="play-triangle" aria-hidden="true"></span>Смотреть видео
             </a>
           </div>
@@ -236,16 +237,14 @@
         <p class="eyebrow">Видео</p>
         <h2 id="video-title">Посмотрите AgroInn в работе</h2>
         <div class="video-grid">
-          <a class="video-card" href="https://youtu.be/PULCRV3fFEU" target="_blank" rel="noopener noreferrer" aria-label="Смотреть видео AgroInn на YouTube">
-            <div class="video-cover video-cover-field">
-              <img src="./assets/field-sunrise.webp" width="1536" height="1024" alt="" loading="lazy">
-              <span class="video-play" aria-hidden="true"><span class="play-triangle"></span></span>
+          <div class="video-card">
+            <div class="video-embed">
+              <iframe src="https://www.youtube-nocookie.com/embed/PULCRV3fFEU" title="Видео AgroInn" width="760" height="428" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             </div>
             <div class="video-copy">
-              <div><h3>Как AgroInn помогает снизить себестоимость урожая</h3><p>Смотреть на YouTube</p></div>
-              <span class="video-arrow" aria-hidden="true"><span class="arrow"></span></span>
+              <div><h3>Как AgroInn помогает снизить себестоимость урожая</h3></div>
             </div>
-          </a>
+          </div>
         </div>
       </div>
     </section>
